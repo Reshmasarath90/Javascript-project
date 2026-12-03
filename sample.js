@@ -1,2 +1,13 @@
 console.log("welcome to javascript");
-//This is a single line comment
+//This is a single line commmnet
+var name ="Reshma";
+console.log(name);
+name = "sarath";
+console.log(name);
+var age=25;
+var age =35;
+console.log(age);
+
+const name2 = "abc";
+name2 = "fgh";
+console.log(name2);
