@@ -14,6 +14,7 @@ console.log1(name1);*/
 name2 = "fgh";
 console.log(name2);*/
 
+//This is a multiline comment
 name2="abc";
 name2="cdh";
 console.log(name2);
