@@ -7,7 +7,12 @@ console.log(name);
 var age=25;
 var age =35;
 console.log(age);
-
-const name2 = "abc";
+let name1="abc";
+name1="fgh";
+/*const name2 = "abc";
 name2 = "fgh";
+console.log(name2);*/
+
+name2="abc";
+name2="cdh";
 console.log(name2);
