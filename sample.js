@@ -7,8 +7,9 @@ console.log(name);
 var age=25;
 var age =35;
 console.log(age);
-let name1="abc";
-name1="fgh";
+/*let name1="abc";
+let name1="fgh";
+console.log1(name1);*/
 /*const name2 = "abc";
 name2 = "fgh";
 console.log(name2);*/
