@@ -1,4 +1,4 @@
-/8function greet(){
+/*function greet(){
     console.log("hello javascript");
 }
 greet(); //function calling
